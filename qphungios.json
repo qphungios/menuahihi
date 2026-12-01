@@ -23,24 +23,10 @@
       "sha256": "84521b60eac7621739f15ab0d54e0eb5012b6eefb9ee9cf8b9e4d1099f3976e3",
       "size": 11115,
       "supportedOS": [
-        {
-          "minimum": "17.0",
-          "maximum": "18.7.1"
-        },
-        {
-          "minimum": "26.0",
-          "maximum": "26.6.1"
-        },
-        {
-          "minimum": "27.0",
-          "maximum": "27.0",
-          "builds": [
-            "24A5355q",
-            "24A5370h",
-            "24A5380h",
-            "24A5390f"
-          ]
-        }
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
       ],
       "featured": true,
       "isPrivate": false,
@@ -48,7 +34,7 @@
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
-        "assets/IMG_0234.png",
+        "assets/IMG_3456.png",
         "assets/IMG_1208.png"
       ],
       "password": "qphungios"
@@ -70,32 +56,18 @@
       "sha256": "028ab0a059781a8d386ccbe56a8c53f3da666d575d75b3e835b00572cd299db2",
       "size": 11117,
       "supportedOS": [
-        {
-          "minimum": "17.0",
-          "maximum": "18.7.1"
-        },
-        {
-          "minimum": "26.0",
-          "maximum": "26.6.1"
-        },
-        {
-          "minimum": "27.0",
-          "maximum": "27.0",
-          "builds": [
-            "24A5355q",
-            "24A5370h",
-            "24A5380h",
-            "24A5390f"
-          ]
-        }
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
       ],
-      "featured": false,
+      "featured": true,
       "isPrivate": false,
       "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
-        "assets/IMG_0234.png",
+        "assets/IMG_3456.png",
         "assets/IMG_1208.png"
       ],
       "password": "qphungios"
@@ -117,24 +89,10 @@
       "sha256": "56442fb36a7d08d51596d4308299caf39f7573508a978d807ad86d80a01a35fc",
       "size": 14621,
       "supportedOS": [
-        {
-          "minimum": "17.0",
-          "maximum": "18.7.1"
-        },
-        {
-          "minimum": "26.0",
-          "maximum": "26.6.1"
-        },
-        {
-          "minimum": "27.0",
-          "maximum": "27.0",
-          "builds": [
-            "24A5355q",
-            "24A5370h",
-            "24A5380h",
-            "24A5390f"
-          ]
-        }
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
       ],
       "featured": true,
       "isPrivate": false,
@@ -142,7 +100,7 @@
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
-        "assets/IMG_0234.png",
+        "assets/IMG_3456.png",
         "assets/IMG_1208.png"
       ],
       "password": "qphungios"
@@ -164,32 +122,18 @@
       "sha256": "90516d0d5155508fc5beffbeb3c4cf3203e0fd6518228601a1fe60042f457d2c",
       "size": 14621,
       "supportedOS": [
-        {
-          "minimum": "17.0",
-          "maximum": "18.7.1"
-        },
-        {
-          "minimum": "26.0",
-          "maximum": "26.6.1"
-        },
-        {
-          "minimum": "27.0",
-          "maximum": "27.0",
-          "builds": [
-            "24A5355q",
-            "24A5370h",
-            "24A5380h",
-            "24A5390f"
-          ]
-        }
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
       ],
-      "featured": false,
+      "featured": true,
       "isPrivate": false,
       "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
-        "assets/IMG_0234.png",
+        "assets/IMG_3456.png",
         "assets/IMG_1208.png"
       ],
       "password": "qphungios"
@@ -211,32 +155,18 @@
       "sha256": "ab75b8cdeae68d1ed29f9cc5619c9265c9adc3de5f5c53dec528b1226c8a0c4f",
       "size": 16724,
       "supportedOS": [
-        {
-          "minimum": "17.0",
-          "maximum": "18.7.1"
-        },
-        {
-          "minimum": "26.0",
-          "maximum": "26.6.1"
-        },
-        {
-          "minimum": "27.0",
-          "maximum": "27.0",
-          "builds": [
-            "24A5355q",
-            "24A5370h",
-            "24A5380h",
-            "24A5390f"
-          ]
-        }
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
       ],
-      "featured": false,
+      "featured": true,
       "isPrivate": false,
       "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
-        "assets/IMG_0234.png",
+        "assets/IMG_3456.png",
         "assets/IMG_1208.png"
       ],
       "password": "qphungios"
@@ -258,32 +188,18 @@
       "sha256": "91685eda1fe30903d62e3b467f1f187210fd18bf30bcf5638559f319304f3a57",
       "size": 16724,
       "supportedOS": [
-        {
-          "minimum": "17.0",
-          "maximum": "18.7.1"
-        },
-        {
-          "minimum": "26.0",
-          "maximum": "26.6.1"
-        },
-        {
-          "minimum": "27.0",
-          "maximum": "27.0",
-          "builds": [
-            "24A5355q",
-            "24A5370h",
-            "24A5380h",
-            "24A5390f"
-          ]
-        }
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
       ],
-      "featured": false,
+      "featured": true,
       "isPrivate": false,
       "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
-        "assets/IMG_0234.png",
+        "assets/IMG_3456.png",
         "assets/IMG_1208.png"
       ],
       "password": "qphungios"
@@ -305,32 +221,18 @@
       "sha256": "1fd71dc61f5caf52ba00ba301fb0b11e1f02b2888377d77cb3d47a509df3f56c",
       "size": 41172,
       "supportedOS": [
-        {
-          "minimum": "17.0",
-          "maximum": "18.7.1"
-        },
-        {
-          "minimum": "26.0",
-          "maximum": "26.6.1"
-        },
-        {
-          "minimum": "27.0",
-          "maximum": "27.0",
-          "builds": [
-            "24A5355q",
-            "24A5370h",
-            "24A5380h",
-            "24A5390f"
-          ]
-        }
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
       ],
-      "featured": false,
+      "featured": true,
       "isPrivate": false,
       "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
-        "assets/IMG_0234.png",
+        "assets/IMG_3456.png",
         "assets/IMG_1208.png"
       ],
       "password": "qphungios"
@@ -352,32 +254,18 @@
       "sha256": "4ba8b4d8ff4d5c2bfafd96ca8225e90f34b5d40c0bcc49a42cfea7d7a29c696d",
       "size": 41113,
       "supportedOS": [
-        {
-          "minimum": "17.0",
-          "maximum": "18.7.1"
-        },
-        {
-          "minimum": "26.0",
-          "maximum": "26.6.1"
-        },
-        {
-          "minimum": "27.0",
-          "maximum": "27.0",
-          "builds": [
-            "24A5355q",
-            "24A5370h",
-            "24A5380h",
-            "24A5390f"
-          ]
-        }
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
       ],
-      "featured": false,
+      "featured": true,
       "isPrivate": false,
       "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
-        "assets/IMG_0234.png",
+        "assets/IMG_3456.png",
         "assets/IMG_1208.png"
       ],
       "password": "qphungios"
@@ -399,32 +287,18 @@
       "sha256": "4451c4d8d6d8648f0a6601ea0c6a8861aba7ec3f690995fe47cd6e2c88095d61",
       "size": 510508,
       "supportedOS": [
-        {
-          "minimum": "17.0",
-          "maximum": "18.7.1"
-        },
-        {
-          "minimum": "26.0",
-          "maximum": "26.6.1"
-        },
-        {
-          "minimum": "27.0",
-          "maximum": "27.0",
-          "builds": [
-            "24A5355q",
-            "24A5370h",
-            "24A5380h",
-            "24A5390f"
-          ]
-        }
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
       ],
-      "featured": false,
+      "featured": true,
       "isPrivate": false,
       "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
-        "assets/IMG_0234.png",
+        "assets/IMG_3456.png",
         "assets/IMG_1208.png"
       ],
       "password": "qphungios"
@@ -446,32 +320,18 @@
       "sha256": "377eb9530b3c5577c74dc691bb91c50e21452b6c3445ebd19c49a6fc45d4274b",
       "size": 510445,
       "supportedOS": [
-        {
-          "minimum": "17.0",
-          "maximum": "18.7.1"
-        },
-        {
-          "minimum": "26.0",
-          "maximum": "26.6.1"
-        },
-        {
-          "minimum": "27.0",
-          "maximum": "27.0",
-          "builds": [
-            "24A5355q",
-            "24A5370h",
-            "24A5380h",
-            "24A5390f"
-          ]
-        }
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
       ],
-      "featured": false,
+      "featured": true,
       "isPrivate": false,
       "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
-        "assets/IMG_0234.png",
+        "assets/IMG_3456.png",
         "assets/IMG_1208.png"
       ],
       "password": "qphungios"
@@ -493,32 +353,18 @@
       "sha256": "da34ab86aa30d2447a0d05918b0748b686dd21e251a4cfdeb130264ad4dfc837",
       "size": 34315,
       "supportedOS": [
-        {
-          "minimum": "17.0",
-          "maximum": "18.7.1"
-        },
-        {
-          "minimum": "26.0",
-          "maximum": "26.6.1"
-        },
-        {
-          "minimum": "27.0",
-          "maximum": "27.0",
-          "builds": [
-            "24A5355q",
-            "24A5370h",
-            "24A5380h",
-            "24A5390f"
-          ]
-        }
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
       ],
-      "featured": false,
+      "featured": true,
       "isPrivate": false,
       "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
-        "assets/IMG_0234.png",
+        "assets/IMG_3456.png",
         "assets/IMG_1208.png"
       ],
       "password": "qphungios"
@@ -540,32 +386,18 @@
       "sha256": "4e54d92de90e6a5d7031008358951a79f615d9a39d5d5ccc17faaadb4ba9f120",
       "size": 34254,
       "supportedOS": [
-        {
-          "minimum": "17.0",
-          "maximum": "18.7.1"
-        },
-        {
-          "minimum": "26.0",
-          "maximum": "26.6.1"
-        },
-        {
-          "minimum": "27.0",
-          "maximum": "27.0",
-          "builds": [
-            "24A5355q",
-            "24A5370h",
-            "24A5380h",
-            "24A5390f"
-          ]
-        }
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
       ],
-      "featured": false,
+      "featured": true,
       "isPrivate": false,
       "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
-        "assets/IMG_0234.png",
+        "assets/IMG_3456.png",
         "assets/IMG_1208.png"
       ],
       "password": "qphungios"
